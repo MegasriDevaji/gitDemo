@@ -1,1 +1,3 @@
 "My first app feature"
+"My first app main"
+"My first app feature2"
