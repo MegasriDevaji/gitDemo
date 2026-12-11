@@ -1,0 +1,16 @@
+.container {
+  display: flex;
+  flex-direction: row;      /* or column */
+  justify-content: space-around;
+  align-items: right;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* THE CHILDREN */
+.item {
+  flex: 1;   /* equal share of space */
+}
+@media (min-width: 768px) {
+  .container { flex-direction: row; }
+}
